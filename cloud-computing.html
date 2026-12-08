@@ -20,6 +20,8 @@
     .nav-list{display:grid;gap:5px;overflow-y:auto;padding-right:4px}
     .nav-link{display:flex;min-height:44px;align-items:center;gap:12px;padding:0 12px;border-radius:10px;color:var(--muted);text-decoration:none;font-size:13px;font-weight:650}
     .nav-link:hover,.nav-link.active{color:var(--primary);background:var(--purple-soft)}
+    .library-home{margin:0 0 18px}
+    .library-home:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
     .nav-icon{display:grid;width:21px;place-items:center;font-size:16px}
     .sidebar-bottom{margin-top:auto;padding:15px 11px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.6}
     .main{min-height:100vh;margin-left:252px}
@@ -55,6 +57,7 @@
 <body>
   <aside class="sidebar" id="sidebar">
     <div class="brand"><img src="mbu-logo.png" alt="Mohan Babu University"><span class="brand-copy"><strong>Digital Library</strong><small>CLOUD COMPUTING</small></span></div>
+    <a class="nav-link library-home" href="index.html"><span class="nav-icon">⌂</span>Library Home</a>
     <div class="side-label">Student Library</div>
     <nav class="nav-list" aria-label="Main navigation">
       <a class="nav-link" href="#overview" data-title="Overview"><span class="nav-icon">⌂</span>Overview</a>
