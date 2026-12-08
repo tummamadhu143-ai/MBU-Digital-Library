@@ -2,7 +2,7 @@
 
 ## MBU Digital Library
 
-A standalone student learning library for exploring coursework in a browser. Use the course selector to switch between Data Science and Cloud Computing. Data Science materials are available now; Cloud Computing has dedicated overview, syllabus, modules, and lab experiment sections ready for the materials you will provide.
+A standalone student learning library with separate Data Science and Cloud Computing websites.
 
 ## Public website
 
@@ -14,7 +14,7 @@ The workflow publishes the static site and its course materials whenever changes
 
 ## Open the library
 
-Open `index.html` in a browser. The student dashboard links to five learning modules, lab experiments, projects, study tools, learning resources, and a demo AI assistant.
+Open `index.html` to choose a course. Data Science opens `data-science.html`, which retains the existing learning modules, lab experiments, assignments, tools, resources, and AI assistant. Cloud Computing opens its separate starter library in `cloud-computing.html`.
 
 The Assignments section includes the Module 1, Module 2, and Module 3 assignment PDFs. Open an assignment in the single-page notebook reader to turn through one sheet at a time, or download its PDF.
 
@@ -26,7 +26,7 @@ Module 2 also includes the 54-page **Tools For Data Science** notebook, the orig
 
 ## Course materials
 
-Data Science lab experiments are listed under Lab Experiments, with downloadable source documents. Cloud Computing materials are kept separate and will be added when provided.
+Data Science lab experiments are listed under Lab Experiments, with downloadable source documents. The separate Cloud Computing starter site has navigation for its syllabus, modules, study materials, labs, assignments, faculty, tools, and references; course-specific materials can be added when provided.
 
 ## Live Python compiler
 
@@ -38,6 +38,6 @@ The review-analysis example uses sample text and does not scrape Amazon. Use an 
 
 The AI model section sends conversation messages to the OpenAI API through the serverless function in `api/chat.js`. The API key is read only from the backend's `OPENAI_API_KEY` environment variable; never put the key in `index.html`, client-side code, or a public repository.
 
-To enable live answers, deploy this repository to Vercel and add `OPENAI_API_KEY` in the Vercel project's server-side environment variables, then redeploy. The default model is `gpt-4o-mini`; set `OPENAI_MODEL` to another model available to your OpenAI project if desired. Set `ALLOWED_ORIGINS` to a comma-separated list of trusted site origins, including `https://tummamadhu143-ai.github.io` when using GitHub Pages. To keep the current GitHub Pages site, set the `ai-api-url` meta tag in `index.html` to the deployed function URL, for example `https://your-vercel-deployment.vercel.app/api/chat`. If you serve the whole site from Vercel, the chat uses `/api/chat` automatically.
+To enable live answers, deploy this repository to Vercel and add `OPENAI_API_KEY` in the Vercel project's server-side environment variables, then redeploy. The default model is `gpt-4o-mini`; set `OPENAI_MODEL` to another model available to your OpenAI project if desired. Set `ALLOWED_ORIGINS` to a comma-separated list of trusted site origins, including `https://tummamadhu143-ai.github.io` when using GitHub Pages. To keep the current GitHub Pages site, set the `ai-api-url` meta tag in `data-science.html` to the deployed function URL, for example `https://your-vercel-deployment.vercel.app/api/chat`. If you serve the whole site from Vercel, the chat uses `/api/chat` automatically.
 
 The chat is a public endpoint with no user sign-in. CORS restricts browser access to the configured site origins but does not prevent direct API requests. Configure usage limits and billing alerts in OpenAI, and consider adding a persistent rate limiter or authentication before sharing the endpoint widely. Chat messages are sent to OpenAI to generate responses; do not enter private or sensitive information. The API key is not sent to the browser.
