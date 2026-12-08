@@ -23,7 +23,9 @@
     .library-home{margin:0 0 18px}
     .library-home:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
     .nav-icon{display:grid;width:21px;place-items:center;font-size:16px}
-    .sidebar-bottom{margin-top:auto;padding:15px 11px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.6}
+    .all-subjects{display:flex;min-height:54px;align-items:center;gap:10px;margin-top:auto;padding:0 13px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-size:13px;font-weight:700}
+    .all-subjects:hover,.all-subjects:focus-visible{border-color:var(--primary);color:var(--primary);outline:none}
+    .all-subjects:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
     .main{min-height:100vh;margin-left:252px}
     .topbar{position:sticky;z-index:4;top:0;display:flex;height:72px;align-items:center;justify-content:space-between;padding:0 36px;border-bottom:1px solid var(--line);background:rgba(25,45,61,.94);backdrop-filter:blur(14px)}
     .topbar-title{font-size:13px;font-weight:750}
@@ -45,6 +47,9 @@
     .content-card{min-height:145px;padding:20px}
     .content-card h2{margin:0 0 8px;font-size:15px}
     .content-card p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
+    .section-link{display:block;color:var(--ink);text-decoration:none;transition:border-color .18s,transform .18s}
+    .section-link:hover{transform:translateY(-1px);border-color:var(--primary)}
+    .section-link:focus-visible{border-color:var(--primary);outline:2px solid var(--primary);outline-offset:2px}
     .empty-state{padding:24px}
     .empty-state strong{display:block;margin-bottom:8px;font-size:14px}
     .empty-state p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
@@ -60,24 +65,22 @@
     <a class="nav-link library-home" href="index.html"><span class="nav-icon">⌂</span>Library Home</a>
     <div class="side-label">Student Library</div>
     <nav class="nav-list" aria-label="Main navigation">
-      <a class="nav-link" href="#overview" data-title="Overview"><span class="nav-icon">⌂</span>Overview</a>
-      <a class="nav-link" href="#syllabus" data-title="Syllabus"><span class="nav-icon">☷</span>Syllabus</a>
-      <a class="nav-link" href="#modules" data-title="Modules"><span class="nav-icon">▦</span>Modules</a>
-      <a class="nav-link" href="#study-materials" data-title="Study Materials"><span class="nav-icon">▤</span>Study Materials</a>
-      <a class="nav-link" href="#lab-experiments" data-title="Lab Experiments"><span class="nav-icon">⚑</span>Lab Experiments</a>
-      <a class="nav-link" href="#assignments" data-title="Assignments"><span class="nav-icon">☷</span>Assignments</a>
-      <a class="nav-link" href="#faculty" data-title="Faculty"><span class="nav-icon">♙</span>Faculty</a>
-      <a class="nav-link" href="#tools" data-title="Tools"><span class="nav-icon">⚒</span>Tools</a>
-      <a class="nav-link" href="#references" data-title="References"><span class="nav-icon">▧</span>References</a>
+      <a class="nav-link" href="#overview" data-title="Home"><span class="nav-icon">⌂</span>Home</a>
+      <a class="nav-link" href="#cloud-computing" data-title="Cloud Computing"><span class="nav-icon">☁</span>Cloud Computing</a>
+      <a class="nav-link" href="#subjects" data-title="Subjects"><span class="nav-icon">▤</span>Subjects</a>
+      <a class="nav-link" href="#hackathons" data-title="Hackathons"><span class="nav-icon">⚑</span>Hackathons</a>
+      <a class="nav-link" href="#projects" data-title="Projects"><span class="nav-icon">⌘</span>Projects</a>
+      <a class="nav-link" href="#skill-learn" data-title="Skill Learn"><span class="nav-icon">✦</span>Skill Learn</a>
+      <a class="nav-link" href="#careers" data-title="Careers"><span class="nav-icon">◉</span>Careers</a>
     </nav>
-    <div class="sidebar-bottom">Mohan Babu University<br>Digital Library</div>
+    <a class="all-subjects" href="index.html"><span aria-hidden="true">←</span>All subjects</a>
   </aside>
   <main class="main">
     <header class="topbar">
       <div class="topbar-left"><button class="mobile-menu" id="menuButton" aria-label="Open navigation">☰</button><span class="topbar-title" id="topbarTitle">Overview</span></div>
       <a href="index.html">Choose a library</a>
     </header>
-    <section class="page" id="overview" data-page-section data-title="Overview">
+    <section class="page" id="overview" data-page-section data-title="Home">
       <div class="welcome-card"><div><span class="eyebrow">Your digital study space</span><h1>Cloud Computing</h1><p>Your course library is ready. Explore the sections in the navigation; course materials can be added as they become available.</p></div></div>
       <div class="cards-grid">
         <article class="card content-card"><h2>Course outline</h2><p>Open the syllabus section for the course outline and learning objectives.</p></article>
@@ -85,6 +88,46 @@
         <article class="card content-card"><h2>Practical work</h2><p>Lab experiments and assignments will be organized in their own sections.</p></article>
         <article class="card content-card"><h2>Course resources</h2><p>Tools and references will be available from the navigation.</p></article>
       </div>
+    </section>
+    <section class="page" id="cloud-computing" data-page-section data-title="Cloud Computing" hidden>
+      <div class="page-heading"><span class="eyebrow">Course library</span><h1>Cloud Computing</h1><p>Explore the course outline, subjects, projects, and learning resources.</p></div>
+      <div class="cards-grid">
+        <a class="card content-card section-link" href="#subjects"><h2>Subjects</h2><p>Browse the syllabus, modules, and study materials.</p></a>
+        <a class="card content-card section-link" href="#projects"><h2>Projects</h2><p>Open practical work and assignment resources.</p></a>
+        <a class="card content-card section-link" href="#skill-learn"><h2>Skill Learn</h2><p>Explore study materials, tools, and references.</p></a>
+      </div>
+    </section>
+    <section class="page" id="subjects" data-page-section data-title="Subjects" hidden>
+      <div class="page-heading"><span class="eyebrow">Course content</span><h1>Subjects</h1><p>Browse the available Cloud Computing course materials.</p></div>
+      <div class="cards-grid">
+        <a class="card content-card section-link" href="#syllabus"><h2>Syllabus</h2><p>Course structure and learning objectives.</p></a>
+        <a class="card content-card section-link" href="#modules"><h2>Modules</h2><p>Module titles, presentations, and notes.</p></a>
+        <a class="card content-card section-link" href="#study-materials"><h2>Study Materials</h2><p>Course documents and study resources.</p></a>
+      </div>
+    </section>
+    <section class="page" id="hackathons" data-page-section data-title="Hackathons" hidden>
+      <div class="page-heading"><span class="eyebrow">Build and collaborate</span><h1>Hackathons</h1><p>Cloud Computing hackathon opportunities and resources.</p></div>
+      <article class="card empty-state"><strong>Hackathon information is coming soon</strong><p>Events, challenges, and participation details will appear here when available.</p></article>
+    </section>
+    <section class="page" id="projects" data-page-section data-title="Projects" hidden>
+      <div class="page-heading"><span class="eyebrow">Practical learning</span><h1>Projects</h1><p>Open practical work and course assignments.</p></div>
+      <div class="cards-grid">
+        <a class="card content-card section-link" href="#lab-experiments"><h2>Lab Experiments</h2><p>Practical work and lab resources.</p></a>
+        <a class="card content-card section-link" href="#assignments"><h2>Assignments</h2><p>Assignment instructions and resources.</p></a>
+      </div>
+    </section>
+    <section class="page" id="skill-learn" data-page-section data-title="Skill Learn" hidden>
+      <div class="page-heading"><span class="eyebrow">Learning resources</span><h1>Skill Learn</h1><p>Explore materials and tools to support your studies.</p></div>
+      <div class="cards-grid">
+        <a class="card content-card section-link" href="#study-materials"><h2>Study Materials</h2><p>Course documents and study resources.</p></a>
+        <a class="card content-card section-link" href="#tools"><h2>Tools</h2><p>Tools and platforms for your coursework.</p></a>
+        <a class="card content-card section-link" href="#references"><h2>References</h2><p>Recommended books, websites, and resources.</p></a>
+      </div>
+    </section>
+    <section class="page" id="careers" data-page-section data-title="Careers" hidden>
+      <div class="page-heading"><span class="eyebrow">Career resources</span><h1>Careers</h1><p>Career guidance and opportunities for Cloud Computing students.</p></div>
+      <article class="card empty-state"><strong>Career information is coming soon</strong><p>Career guidance and opportunities will be added when available.</p></article>
+      <div class="cards-grid"><a class="card content-card section-link" href="#faculty"><h2>Faculty</h2><p>View course faculty information.</p></a></div>
     </section>
     <section class="page" id="syllabus" data-page-section data-title="Syllabus" hidden>
       <div class="page-heading"><span class="eyebrow">Course outline</span><h1>Syllabus</h1><p>Course structure and learning objectives.</p></div>
