@@ -1,8 +1,8 @@
 # MBU-Digital-Library
 
-## Data Science Digital Library
+## MBU Digital Library
 
-A standalone student learning library for exploring data science coursework in a browser.
+A standalone student learning library for exploring coursework in a browser. Use the course selector to switch between Data Science and Cloud Computing. Data Science materials are available now; Cloud Computing has dedicated overview, syllabus, modules, and lab experiment sections ready for the materials you will provide.
 
 ## Public website
 
@@ -24,13 +24,13 @@ Module 1 and Module 2 include two-page, animated notebooks generated from their 
 
 Module 2 also includes the 54-page **Tools For Data Science** notebook, the original DOCX, and a PDF copy.
 
-## Student project links
+## Course materials
 
-GitHub-linked projects are managed under Projects. Experiment files added under Lab Experiments are stored locally in the current browser and are not uploaded to the public website.
+Data Science lab experiments are listed under Lab Experiments, with downloadable source documents. Cloud Computing materials are kept separate and will be added when provided.
 
 ## Live Python compiler
 
-The Projects section includes ten Data Science experiments, each divided into A, B, and C sections, with the original DOCX available to download. Choose an experiment and section to load its starter program into the in-browser Python editor, edit it, and choose **Run Python**. The earlier quick examples remain available in the same selector. Python runs locally in a Web Worker through Pyodide; the first run downloads the runtime and required packages from the public CDN, so an internet connection is required. Code and output are not uploaded by the library. Experiment 8 uses local sample HTML and sample reviews; it does not scrape Amazon or contact websites.
+The Lab Experiments section includes ten Data Science experiments, each divided into A, B, and C sections, with the original DOCX available to download. Choose an experiment and section to load its starter program into the in-browser Python editor, edit it, and choose **Run Python**. The earlier quick examples remain available in the same selector. Python runs locally in a Web Worker through Pyodide; the first run downloads the runtime and required packages from the public CDN, so an internet connection is required. Code and output are not uploaded by the library. Experiment 8 uses local sample HTML and sample reviews; it does not scrape Amazon or contact websites.
 
 The review-analysis example uses sample text and does not scrape Amazon. Use an approved API or licensed dataset for product reviews. The example emotion classifier is rule-based; it is not a trained model.
 
