@@ -10,52 +10,49 @@
     *{box-sizing:border-box}
     body{min-height:100vh;margin:0;color:var(--ink);background:var(--canvas)}
     body:before{position:fixed;z-index:-1;inset:0;background:linear-gradient(rgba(23,16,31,.72),rgba(23,16,31,.84)),url("mbu-campus-background.png") center/cover no-repeat;content:""}
-    .landing{width:min(920px,calc(100% - 36px));margin:auto;padding:clamp(34px,8vh,76px) 0 42px}
-    .brand{display:flex;align-items:center;gap:14px;margin-bottom:clamp(38px,8vh,76px)}
-    .brand img{width:88px;height:auto;max-height:58px;object-fit:contain;border-radius:4px;background:#fff}
-    .brand strong{display:block;font-size:14px}
-    .brand span{display:block;margin-top:5px;color:var(--muted);font-size:10px;letter-spacing:.12em}
-    .intro{max-width:680px}
-    .eyebrow{color:var(--primary);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-    h1{margin:12px 0;font-size:clamp(32px,5vw,48px);letter-spacing:-.05em}
-    .intro p{max-width:580px;margin:0;color:var(--muted);font-size:15px;line-height:1.7}
-    .course-list{display:grid;gap:16px;max-width:760px;margin-top:34px}
-    .course-card{display:flex;min-height:116px;align-items:center;gap:20px;padding:22px 26px;border:1px solid var(--line);border-radius:18px;color:var(--ink);background:rgba(25,45,61,.96);box-shadow:var(--shadow);text-decoration:none;transition:transform .18s,border-color .18s,background .18s}
-    .course-card:hover,.course-card:focus-visible{transform:translateY(-2px);border-color:var(--primary);background:#203d53;outline:none}
-    .course-icon{display:grid;width:54px;height:54px;flex:0 0 auto;place-items:center;border-radius:15px;color:var(--primary);background:#1d3d54;font-size:25px}
+    .landing{display:flex;width:min(100%,620px);min-height:100vh;flex-direction:column;justify-content:center;margin:auto;padding:48px 28px;text-align:center}
+    .brand{display:grid;justify-items:center;gap:15px;margin-bottom:25px}
+    .brand-mark{display:grid;width:58px;height:58px;place-items:center;border-radius:17px;color:#fff;background:linear-gradient(145deg,#5446a5,#352879);box-shadow:0 8px 20px rgba(0,0,0,.2);font-size:15px;font-weight:800;letter-spacing:.02em}
+    .brand span{color:#d8dced;font-size:10px;font-weight:800;letter-spacing:.18em}
+    .intro{max-width:560px;margin:0 auto}
+    h1{margin:0 0 12px;color:#fff;font-size:clamp(30px,5vw,43px);letter-spacing:-.045em;line-height:1.15}
+    .intro p{margin:0;color:#e0e5ef;font-size:14px;line-height:1.7}
+    .course-list{display:grid;width:100%;max-width:540px;gap:14px;margin:30px auto 0}
+    .course-card{display:flex;min-height:108px;align-items:center;gap:18px;padding:20px 24px;border:1px solid rgba(255,255,255,.72);border-radius:17px;color:#20283a;background:rgba(255,255,255,.95);box-shadow:0 12px 32px rgba(0,0,0,.16);text-align:left;text-decoration:none;transition:transform .18s,border-color .18s,box-shadow .18s}
+    .course-card:hover{transform:translateY(-2px);border-color:#c8c8ed;box-shadow:0 16px 36px rgba(0,0,0,.22)}
+    .course-card:focus-visible{outline:3px solid #c9c4ff;outline-offset:4px}
+    .course-icon{display:grid;width:52px;height:52px;flex:0 0 auto;place-items:center;border-radius:14px;color:#53618e;background:#f0f1f8;font-size:13px;font-weight:800;letter-spacing:.02em}
+    .course-card:nth-child(2) .course-icon{color:#28749a;background:#edf7fb}
     .course-copy{flex:1}
-    .course-copy strong{display:block;font-size:18px}
-    .course-copy span{display:block;margin-top:6px;color:var(--muted);font-size:12px;line-height:1.5}
-    .arrow{color:var(--primary);font-size:24px}
-    footer{margin-top:42px;color:var(--muted);font-size:11px}
-    @media(max-width:520px){.course-card{min-height:102px;gap:14px;padding:18px}.course-icon{width:46px;height:46px}.course-copy strong{font-size:16px}}
+    .course-copy strong{display:block;font-size:17px}
+    .course-copy span{display:block;margin-top:6px;color:#687184;font-size:12px;line-height:1.5}
+    .arrow{color:#57598b;font-size:20px}
+    @media(max-width:520px){.landing{padding:36px 20px}.brand{margin-bottom:22px}.course-card{min-height:96px;gap:14px;padding:17px}.course-icon{width:46px;height:46px}.course-copy strong{font-size:16px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
 <body>
   <main class="landing">
     <div class="brand">
-      <img src="mbu-logo.png" alt="Mohan Babu University">
-      <div><strong>MBU Digital Library</strong><span>STUDENT LEARNING SPACE</span></div>
+      <span class="brand-mark" aria-hidden="true">MBU</span>
+      <span>YOUR ACADEMIC SPACE</span>
     </div>
     <section class="intro" aria-labelledby="page-title">
-      <span class="eyebrow">Choose your library</span>
-      <h1 id="page-title">Welcome to your digital library</h1>
-      <p>Select a course to open its dedicated learning space.</p>
+      <h1 id="page-title">Choose your learning library</h1>
+      <p>Select a subject to open its dedicated digital library.</p>
     </section>
     <nav class="course-list" aria-label="Course libraries">
       <a class="course-card" href="data-science.html">
-        <span class="course-icon" aria-hidden="true">▦</span>
-        <span class="course-copy"><strong>Data Science</strong><span>Open modules, lab experiments, assignments, tools, and learning resources.</span></span>
+        <span class="course-icon" aria-hidden="true">DS</span>
+        <span class="course-copy"><strong>Data Science</strong><span>Open the Data Science Digital Library</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
       <a class="course-card" href="cloud-computing.html">
-        <span class="course-icon" aria-hidden="true">☁</span>
-        <span class="course-copy"><strong>Cloud Computing</strong><span>Open the Cloud Computing course library.</span></span>
+        <span class="course-icon" aria-hidden="true">CC</span>
+        <span class="course-copy"><strong>Cloud Computing</strong><span>Open the Cloud Computing Digital Library</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
     </nav>
-    <footer>Mohan Babu University · Digital Library</footer>
   </main>
 </body>
 </html>
