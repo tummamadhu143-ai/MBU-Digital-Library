@@ -12,7 +12,7 @@
     body:before{position:fixed;z-index:-1;inset:0;background:linear-gradient(rgba(23,16,31,.72),rgba(23,16,31,.84)),url("mbu-campus-background.png") center/cover no-repeat;content:""}
     .landing{display:flex;width:min(100%,620px);min-height:100vh;flex-direction:column;justify-content:center;margin:auto;padding:48px 28px;text-align:center}
     .brand{display:grid;justify-items:center;gap:15px;margin-bottom:25px}
-    .brand-mark{display:grid;width:58px;height:58px;place-items:center;border-radius:17px;color:#fff;background:linear-gradient(145deg,#5446a5,#352879);box-shadow:0 8px 20px rgba(0,0,0,.2);font-size:15px;font-weight:800;letter-spacing:.02em}
+    .brand-mark{display:block;width:170px;height:auto;object-fit:contain;border-radius:4px;background:#fff}
     .brand span{color:#d8dced;font-size:10px;font-weight:800;letter-spacing:.18em}
     .intro{max-width:560px;margin:0 auto}
     h1{margin:0 0 12px;color:#fff;font-size:clamp(30px,5vw,43px);letter-spacing:-.045em;line-height:1.15}
@@ -34,7 +34,7 @@
 <body>
   <main class="landing">
     <div class="brand">
-      <span class="brand-mark" aria-hidden="true">MBU</span>
+      <img class="brand-mark" src="mbu-logo.png" alt="Mohan Babu University">
       <span>YOUR ACADEMIC SPACE</span>
     </div>
     <section class="intro" aria-labelledby="page-title">
