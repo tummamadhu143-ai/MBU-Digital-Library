@@ -29,6 +29,12 @@
     .topbar-title{font-size:13px;font-weight:750}
     .topbar a{color:var(--muted);font-size:12px;text-decoration:none}
     .topbar a:hover{color:var(--primary)}
+    .topbar-actions{display:flex;align-items:center;gap:18px}
+    .site-progress{display:flex;align-items:center;gap:9px}
+    .site-progress-label{color:var(--muted);font-size:10px;white-space:nowrap}
+    .progress-ring{position:relative;display:grid;width:42px;height:42px;place-items:center;border-radius:50%;color:var(--ink);background:conic-gradient(var(--primary) 0 50%,rgba(255,255,255,.22) 50% 100%);font-size:10px;font-weight:800}
+    .progress-ring:before{position:absolute;inset:4px;border-radius:50%;background:var(--paper);content:""}
+    .progress-ring span{position:relative}
     .page{width:min(100%,1220px);margin:auto;padding:34px 36px 60px}
     .page[hidden]{display:none}
     .page-heading{margin-bottom:25px}
@@ -53,7 +59,7 @@
     .empty-state p{margin:0;color:var(--muted);font-size:12px;line-height:1.65}
     .mobile-menu{display:none;border:0;color:var(--ink);background:none;font-size:20px}
     @media(max-width:920px){.sidebar{width:218px}.main{margin-left:218px}.page{padding-right:22px;padding-left:22px}.topbar{padding:0 22px}}
-    @media(max-width:680px){.sidebar{width:252px;transform:translateX(-100%);transition:transform .2s ease;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:62px;padding:0 17px}.mobile-menu{display:block}.topbar-left{display:flex;align-items:center;gap:11px}.page{padding:25px 16px 45px}.cards-grid{grid-template-columns:1fr}.welcome-card{min-height:175px;padding:23px}}
+    @media(max-width:680px){.sidebar{width:252px;transform:translateX(-100%);transition:transform .2s ease;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.main{margin-left:0}.topbar{height:62px;padding:0 17px}.mobile-menu{display:block}.topbar-left{display:flex;align-items:center;gap:11px}.topbar-actions{gap:10px}.site-progress-label{display:none}.progress-ring{width:38px;height:38px}.page{padding:25px 16px 45px}.cards-grid{grid-template-columns:1fr}.welcome-card{min-height:175px;padding:23px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -75,7 +81,13 @@
   <main class="main">
     <header class="topbar">
       <div class="topbar-left"><button class="mobile-menu" id="menuButton" aria-label="Open navigation">☰</button><span class="topbar-title" id="topbarTitle">Overview</span></div>
-      <a href="index.html">Choose a library</a>
+      <div class="topbar-actions">
+        <div class="site-progress">
+          <span class="site-progress-label">Estimated site progress</span>
+          <div class="progress-ring" role="img" aria-label="Estimated website development progress: 50 percent"><span aria-hidden="true">50%</span></div>
+        </div>
+        <a href="index.html">Choose a library</a>
+      </div>
     </header>
     <section class="page" id="overview" data-page-section data-title="Home">
       <div class="welcome-card"><div><span class="eyebrow">Your digital study space</span><h1>Cloud Computing</h1><p>Your course library is ready. Explore the sections in the navigation; course materials can be added as they become available.</p></div></div>
