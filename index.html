@@ -22,12 +22,13 @@
     .course-card:hover{transform:translateY(-2px);border-color:#c8c8ed;box-shadow:0 16px 36px rgba(0,0,0,.22)}
     .course-card:focus-visible{outline:3px solid #c9c4ff;outline-offset:4px}
     .course-icon{display:grid;width:52px;height:52px;flex:0 0 auto;place-items:center;border-radius:14px;color:#53618e;background:#f0f1f8;font-size:13px;font-weight:800;letter-spacing:.02em}
+    .course-icon-image{width:68px;height:68px;object-fit:contain;border-radius:10px;background:#fff}
     .course-card:nth-child(2) .course-icon{color:#28749a;background:#edf7fb}
     .course-copy{flex:1}
     .course-copy strong{display:block;font-size:17px}
     .course-copy span{display:block;margin-top:6px;color:#687184;font-size:12px;line-height:1.5}
     .arrow{color:#57598b;font-size:20px}
-    @media(max-width:520px){.landing{padding:36px 20px}.brand{margin-bottom:22px}.course-card{min-height:96px;gap:14px;padding:17px}.course-icon{width:46px;height:46px}.course-copy strong{font-size:16px}}
+    @media(max-width:520px){.landing{padding:36px 20px}.brand{margin-bottom:22px}.course-card{min-height:96px;gap:14px;padding:17px}.course-icon{width:46px;height:46px}.course-icon-image{width:56px;height:56px}.course-copy strong{font-size:16px}}
     @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
   </style>
 </head>
@@ -43,12 +44,12 @@
     </section>
     <nav class="course-list" aria-label="Course libraries">
       <a class="course-card" href="data-science.html">
-        <span class="course-icon" aria-hidden="true">DS</span>
+        <img class="course-icon course-icon-image" src="data-science-logo.png" alt="" aria-hidden="true">
         <span class="course-copy"><strong>Data Science</strong><span>Open the Data Science Digital Library</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
       <a class="course-card" href="cloud-computing.html">
-        <span class="course-icon" aria-hidden="true">CC</span>
+        <img class="course-icon course-icon-image" src="cloud-computing-logo.png" alt="" aria-hidden="true">
         <span class="course-copy"><strong>Cloud Computing</strong><span>Open the Cloud Computing Digital Library</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a>
